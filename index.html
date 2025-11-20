@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- hero section -->
+    <div class="hero_part">
+      <div class="header">
+        <div class="header_left">
+          <a href="" class="main_logo">
+            <img src="assets/icons/mainLogo.svg" alt="" />
+          </a>
+          <a href="">
+            <img src="assets/icons/home.svg" alt="" />
+            <span>Inicio</span>
+          </a>
+          <a href="">
+            <img src="assets/icons/series.svg" alt="" />
+            <span>Series</span>
+          </a>
+          <a href="">
+            <img src="assets/icons/movie.svg" alt="" />
+            <span>Peliculas</span>
+          </a>
+          <a href="">
+            <img src="assets/icons/originals.svg" alt="" />
+            <span class="originales">Originales</span>
+          </a>
+        </div>
+        <div class="header_right">
+          <a href="">
+            <img src="assets/icons/search.svg" alt="" />
+            <span>Buscar</span>
+          </a>
+          <a href="">
+            <img src="assets/icons/plus.svg" alt="" />
+            <span>Mi Lista</span>
+          </a>
+          <a href="">
+            <img src="assets/icons/Avatar.svg" alt="" />
+          </a>
+        </div>
+      </div>
+      <div class="movie_info_container">
+        <img class="logo" src="assets/icons/logo.svg" alt="" />
+        <p class="movie_info">
+          Tras la caída del Imperio Galáctico, la anarquía se ha esparcido en la
+          Galaxia. Un pistolero solitario se abre paso por los bordes
+          exteriores, ganándose su lugar como cazarrecompensas.
+        </p>
+        <div class="btn_container">
+          <button class="play_button">
+            <img src="assets/icons/Play_Icon.svg" alt="" />
+            <span>VER AHORA</span>
+          </button>
+          <button class="info_button">
+            <img src="assets/icons/info.svg" alt="" />
+            <span>MÁS INFORMACIÓN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- movie catalog -->
+    <div class="movie_catalog">
+      <div class="row1_name">
+        <div class="progress_container">
+          <p class="progress_left">Lo más nuevo</p>
+          <div class="progress_right">
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="row1_pictures">
+        <img src="assets/images/row1pic1.png" alt="" />
+        <img src="assets/images/row1pic2.png" alt="" />
+        <img src="assets/images/row1pic3.png" alt="" />
+        <img src="assets/images/row1pic4.png" alt="" />
+        <img src="assets/images/row1pic5.png" alt="" />
+      </div>
+
+      <div class="row1_name">
+        <div class="progress_container">
+          <p class="progress_left">Series</p>
+          <div class="progress_right">
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="row1_pictures">
+        <img src="assets/images/row2pic1.png" alt="" />
+        <img src="assets/images/row2pic2.png" alt="" />
+        <img src="assets/images/row2pic3.png" alt="" />
+        <img src="assets/images/row2pic4.png" alt="" />
+        <img src="assets/images/row2pic5.png" alt="" />
+      </div>
+
+      <div class="row1_name">
+        <div class="progress_container">
+          <p class="progress_left">Películas</p>
+          <div class="progress_right">
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="row1_pictures">
+        <img src="assets/images/row3pic1.png" alt="" />
+        <img src="assets/images/row3pic2.png" alt="" />
+        <img src="assets/images/row3pic3.png" alt="" />
+        <img src="assets/images/row3pic4.png" alt="" />
+        <img src="assets/images/row3pic5.png" alt="" />
+      </div>
+
+      <div class="row1_name">
+        <div class="progress_container">
+          <p class="progress_left">Cortos</p>
+          <div class="progress_right">
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="row1_pictures">
+        <img src="assets/images/row4pic1.png" alt="" />
+        <img src="assets/images/row4pic2.png" alt="" />
+        <img src="assets/images/row4pic3.png" alt="" />
+        <img src="assets/images/row4pic4.png" alt="" />
+        <img src="assets/images/row4pic5.png" alt="" />
+      </div>
+    </div>
+    <!-- footer section's code starts here -->
+    <div class="footer">
+      <img src="assets/icons/mainLogo.svg" alt="" />
+      <div class="footer_links">
+        <a href="">Política de privacidad</a>
+        <a href="">Acuerdo de suscripción</a>
+        <a href="">Ayuda</a>
+        <a href="">Dispositivos compatible</a>
+        <a href="">Acerca de Disney+</a>
+        <a href="">Publicidad personalizada</a>
+      </div>
+      <p class="footer_info">
+        Disney+ es un servicio por suscripción de pago, su contenido está sujeto
+        a disponibilidad. El servicio Disney+ es comercializado por Disney DTC
+        LATAM, Inc., 2400 W Alameda AVE., Burbank CA 91521.
+      </p>
+      <p class="footer_copyright">© Disney. Todos los derechos reservados.</p>
+    </div>
+   
+
+    <!-- scrol reveal js code starts here, adding animations using this library -->
+   <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+      ScrollReveal().reveal(".header_left a", {
+        origin: "top",
+        distance: "100px",
+        duration: 1400,
+        delay: 200,
+        interval: 200,
+      });
+      ScrollReveal().reveal(".header_right a", {
+        origin: "bottom",
+        distance: "100px",
+        duration: 1400,
+        delay: 200,
+        interval: 200,
+      });
+      
+    </script>
+  </body>
+</html>
